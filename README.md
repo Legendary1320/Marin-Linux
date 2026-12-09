@@ -89,3 +89,26 @@ The goal is to create a reproducible installation for an external SSD, independe
 ## License
 
 License to be determined.
+
+---
+
+## Screenshots
+
+Explore the Marin Linux dektop environment and its visual customization.
+
+## *Capturas de pantalla*
+
+*Explora el entorno de escritorio de Marin Linux y sus personalización visual.*
+
+### Desktop environment / *Entorno de escritorio*
+
+![Marin Linux Desktop / *Escritorio de Marin Linux*](docs/screenshots/desktop-wallpaper.png)
+![Desktop Applications / *Aplicaciones de escritorio*](docs/screenshots/desktop-apps.png)
+
+### Terminal & System Information / *Terminal e Información del Sistema*
+
+![Fastfetch and Kitty](docs/screenshots/fastfetch-terminal.png)
+
+### Login Screen / *Pantalla de Inicio de Sesión*
+
+![Noctalia Greeter](docs/screenshots/noctalia-greeter.png)
