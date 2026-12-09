@@ -1,0 +1,40 @@
+# noctalia-greeter greeter.toml
+# [session] default/last, [user] default, [appearance] scheme/password_style/hide_logo
+# [output] name/layout/scale/width/height/transforms, [idle] timeout, [cursor] theme/size/path
+# [keyboard] layout/variant/options/numlock
+# [auth] allow_empty_password (bool, default false; enables fingerprint/smartcard PAM auth)
+
+[appearance]
+scheme = "Synced"
+theme_mode = "light"
+corner_radius_scale = 1.3
+
+[auth]
+allow_empty_password = false
+
+[session]
+default = "Hyprland (uwsm-managed)"
+
+[appearance.palette]
+primary = "#E99CBD"
+on_primary = "#963B50"
+secondary = "#F3B6CD"
+on_secondary = "#963B50"
+tertiary = "#FFF0C5"
+on_tertiary = "963B50"
+error = "#C94F65"
+on_error = "#FFFFFF"
+surface = "#FFF7FA"
+on_surface = "#963B50"
+surface_variant = "#F3B6CD"
+on_surface_variant = "#963B50"
+outline = "#E99CBD"
+shadow = "#963B50"
+hover = "#FFF0C5"
+on_hover = "#963B50"
+
+[appearance.wallpaper]
+path = "/var/lib/noctalia-greeter/1400582.png"
+fill_mode = "crop"
+blur = 0.20
+tint = 0.10

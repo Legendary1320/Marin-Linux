@@ -1,0 +1,101 @@
+/*=====================================================
+  MARIN LINUX - KAWAII WAYBAR
+ ==================================================== */
+
+*{
+  font-family:"JetBrainsMono Nerd Font";
+  font-size: 13px;
+  font-weight: 600;
+  border: none;
+  min-height: 0;
+}
+
+/* Barra principal */
+window#waybar {
+    background: rgba(255, 218, 232, 0.95);
+    color: #795064;
+}
+
+/* Módulos generales */
+#workspaces,
+#window,
+#clock,
+#cpu,
+#memory,
+#pulseaudio
+#network,
+#tray {
+    background: #fff2f7;
+    margin: 6px 4px;
+    padding: 0 12px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+/* Escritorios */
+#workspaces {
+    padding: 5px 12px;
+}
+
+#workspaces button {
+    color: transparent;
+    min-width: 16px;
+    min-height: 16px;
+    padding: 0;
+    margin: 0 5px;
+    border: none;
+    border-radius: 50%;
+    background: #e9c5d5;
+    transition: all 0.2s ease;
+    font-size: 10px;
+}
+
+#workspaces button.active {
+    background: #e99cbd;
+    color: transparent;
+    min-width: 30px;
+    min-height: 10px;
+    border-radius: 999px;
+}
+
+#workspaces button.hover {
+    background: #f4bad2;
+}
+
+/* Ventana activa */
+#window {
+    color: #98708b;
+}
+
+/* Reloj: amarillo mantequilla */
+#clock {
+    background: #fff0c5;
+    color: #80633e;
+    font-weight: 700;
+}
+
+/* Rendimiento */
+#cpu,
+#memory {
+    color: #a16e91;
+}
+
+/* Sonido y conexión */
+#pulseaudio,
+#network {
+    color: #98704f;
+}
+
+/* Bandeja del sistema */
+#tray {
+    background: #fff8fb;
+}
+
+/* Estados especiales */
+#pulseaudio.muted {
+    color: #c5a5b4;
+}
+
+#network.disconnected {
+    color: #d58a9f;
+}

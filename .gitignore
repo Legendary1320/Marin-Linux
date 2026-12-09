@@ -1,0 +1,23 @@
+# Archivos temporales
+*.tmp
+*.log
+*.bak
+*~
+
+# Cachés
+.cache/
+__pycache__/
+*.pyc
+
+# Entornos y secretos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Archivos locales
+.DS_Store
+Thumbs.db

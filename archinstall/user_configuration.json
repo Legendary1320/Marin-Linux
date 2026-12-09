@@ -1,0 +1,52 @@
+{
+  "archinstall-language": "English",
+  "bootloader": "Systemd-boot",
+  "bootloader_config": {
+    "bootloader": "Systemd-boot",
+    "uki": false,
+    "removable": true
+  },
+  "hostname": "marin-linux",
+  "kernels": ["linux"],
+  "locale_config": {
+    "kb_layout": "es",
+    "sys_enc": "UTF-8",
+    "sys_lang": "es_ES"
+  },
+  "network_config": {
+    "type": "NetworkManager"
+  },
+  "ntp": true,
+  "packages" : [
+    "hyprland",
+    "waybar",
+    "kitty",
+    "fastfetch",
+    "hyprlock",
+    "hyprlauncher",
+    "awww",
+    "noctalia-greeter",
+    "greetd",
+    "ttf-jetbrains-mono-nerd",
+    "bibata-cursor-theme",
+    "imagemagick",
+    "polkit-gnome",
+    "pavucontrol",
+    "playerctl",
+    "networkmanager",
+    "uwsm",
+    "dbus",
+    "xorg-xwayland",
+    "pipewire",
+    "wireplumber",
+    "pipewire-pulse",
+    "xdg-desktop-portal",
+    "xdg-desktop-portal-hyprland",
+    "git",
+    "base-devel"
+  ],
+  "profile_config": null,
+  "services": ["NetworkManager", "greetd"],
+  "timezone": "Europe/Madrid",
+  "version": "2.6.0"
+}
