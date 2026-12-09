@@ -8,7 +8,6 @@ awww
 noctalia-greeter
 greetd
 ttf-jetbrains-mono-nerd
-bibata-cursor-theme
 imagemagick
 polkit-gnome
 pavucontrol

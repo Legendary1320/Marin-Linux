@@ -1,10 +1,17 @@
 {
   "archinstall-language": "English",
+  "audio_config": {
+    "audio": "pipewire"
+  },
   "bootloader": "Systemd-boot",
   "bootloader_config": {
     "bootloader": "Systemd-boot",
     "uki": false,
     "removable": true
+  },
+  "disk_config": {
+    "config_type": "pre_mounted_config",
+    "mountpoint": "/mnt/archinstall"
   },
   "hostname": "marin-linux",
   "kernels": ["linux"],
@@ -28,7 +35,6 @@
     "noctalia-greeter",
     "greetd",
     "ttf-jetbrains-mono-nerd",
-    "bibata-cursor-theme",
     "imagemagick",
     "polkit-gnome",
     "pavucontrol",

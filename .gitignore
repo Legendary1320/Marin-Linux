@@ -21,3 +21,7 @@ id_ed25519
 # Archivos locales
 .DS_Store
 Thumbs.db
+
+# Credenciales de Archinstall
+user_credentials.json
+**/user_credentials.json
